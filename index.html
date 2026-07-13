@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Waheguru Logistics | Shipping and Courier Services in UK</title>
+        <meta name="description" content="Waheguru Logistics is UK based Logistics and Courier Shipping Company helping over millions of people in United Kingdom.">
+        <link rel="stylesheet" href="css/main.css">
+        <script src="https://kit.fontawesome.com/3413927b1a.js" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <header id="myhead">
+            <p id="logo">Waheguru<br>Logistics</p>
+            <nav id="desk-nav">
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+            </nav>
+            <a id="desk-con" href="contact.html"><i class="fa-solid fa-phone"></i></a>
+            <button onclick="openNav()" id="ham">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>    
+        <nav id="mynav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="gallery.html">Gallery</a>
+         </nav>    
+        <script>
+                
+
+            function openNav() {
+                var x = document.getElementById('mynav');
+                x.classList.toggle("openNav");
+            }
+
+
+        </script>
+        <div id="coverLanding">
+            <div id="cover-1">
+                <h1>Delivering Excellence, <span>One Mile at a Moment</span></h1>
+                <p class="cover-center">Reliable logistics and transport solutions across the UK, powered by precision, speed, and a commitment to getting every delivery where it needs to be—on time, every time.</p>
+                <div id="coverAction">
+                    <a href="services.html">Our Services</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <img id="heroImage" src="graphics/landing-cover.jpg">
+            </div>
+            <script>
+                const heroImage = document.getElementById('heroImage');
+                function changeHeroImage() {
+                    if (window.innerWidth >= 720) {
+                        heroImage.src = "graphics/landing-cover-desk.jpg";
+                    } else {
+                        heroImage.src = "graphics/landing-cover.jpg";
+                    }
+                }
+                changeHeroImage();
+                window.addEventListener("resize", changeHeroImage);
+            </script>
+        </div>
+        <div id="base2">
+            <h2>Moving Business Forward<span>.</span></h2>
+            <p class="cover-center">From local deliveries to nationwide freight, we provide dependable logistics solutions that keep your supply chain running smoothly.</p>
+            <div id="three-base2">
+                <div class="base2Plates">
+                    <div>
+                        <span></span>
+                        <h5>Confidence & Trust</h5>
+                    </div>
+                    <p>We combine efficient transport, experienced professionals, and reliable service to ensure your goods arrive safely, securely, and on schedule.</p>
+                </div>
+                <div class="base2Plates">
+                    <div>
+                        <span></span>
+                        <h5>Premium Logistics</h5>
+                    </div>
+                    <p>End-to-end logistics solutions designed to simplify transportation, optimize delivery performance, and support businesses throughout the United Kingdom.</p>
+                </div>
+                <div class="base2Plates">
+                    <div>
+                        <span></span>
+                        <h5>High-End Enterprise</h5>
+                    </div>
+                    <p>We deliver more than freight—we deliver confidence through dependable transportation, real-time coordination, and exceptional customer service.</p>
+                </div>
+            </div>
+        </div>
+        <div id="base3">
+            <div id="base3text">
+                <h2>Trusted by Leading Businesses</h2>
+                <h4>Your Trusted Logistics Partner Across the UK.</h4>
+                <ul>
+                    <li>Driven by Reliability<span class="cursor">|</span></li>
+                    <li>Logistics Without Limits<span class="cursor">|</span></li>
+                    <li>Delivering Beyond Expectations<span class="cursor">|</span></li>
+                    <li>Trusted Across the UK<span class="cursor">|</span></li>
+                    <li>Precision in Every Delivery</li>
+                </ul>
+            </div>
+            <div id="base3img">
+                <img src="graphics/giani-stands.jpg">
+            </div>
+        </div>
+        <div id="contact">
+            <h2>Let's Get Your Shipment Moving</h2>
+            <p>Whether you need a one-time delivery or a long-term logistics partner, our team is ready to help. Contact us today for a fast, no-obligation quote.</p>
+            <div>
+                <a id="hard" href="tel:">Call Now</a>
+                <a id="soft" href="services.html">Explore Services First</a>
+            </div>
+        </div>
+        <footer>
+            <div id="f-logo">
+                <p id="logo" style="color: #fff; font-size: 28px; margin-top: 42px;">Waheguru<br>Logistics</p>
+            </div>
+            <div class="links">
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="links">
+                <a href="contact.html">Contact</a>
+                <a href="gallery.html">Gallery</a>
+            </div>
+            <div id="con">
+                <a href="tel:"> <i class="fa-solid fa-phone"></i> Call Now</a>
+            </div>
+            <div id="tech">
+                <h3>Technology Partner</h3>
+                <img onclick="window.open('https://mannancomputers.com', '_parent')" src="https://mannan-computers.netlify.app/graphics/mannan-computers-logo.png" alt="Mannan Computers Logo">
+                <h1>Mannan Computers</h1>
+                <h4>Making Technology Easy for All Generations</h4>                
+                <a href="https://www.instagram.com/mannancomputers/"><i class="fa-brands fa-instagram"></i> @mannancomputers</a>
+            </div>
+        </footer>
+        <span id="tag">© All Right Reserved. Waheguru Logistics. Design & Development <a href="https://mannancomputers.com"> &nbsp; mannancomputers.com</a></span>
+    </body>
+</html> a
